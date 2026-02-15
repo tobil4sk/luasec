@@ -169,6 +169,9 @@ jobs:
       - name: Build LuaSec
         run: luarocks make luasec-dev-1.rockspec
 
+      - name: Build LuaSec
+        run: lua test.lua || luajit test.lua
+
   # MinGW-w64 binaries
   # provided by MSYS2
   test-MinGW-w64:
